@@ -2,7 +2,7 @@
 
 Cloud & platform engineer in Tokyo with about 9 years in infrastructure, from large-scale
 data center networking to AWS cloud platforms, Kubernetes, and CI/CD automation. I design
-and build cloud-native platforms for financial institutions.
+and build cloud platforms for financial, construction, and corporate clients across AWS, Azure, and IBM Cloud.
 
 ## What I do
 
